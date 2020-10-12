@@ -13,3 +13,5 @@ Drinking and smoking - Should be implemented, just with Monica-specific response
 Phong's keys and locked doors - Since the ownership of keys is a crucial element to the Witness plot (the clock key is mentioned as the thing that helps convict Monica) I think we should keep this--perhaps not in a way where Phong's keys are truly essential to winning, but where you can explore more of the house, and also get a bad outcome if Phong doesn't get the keys back before the Detective arrives because there's a ruckus about the keys' location and it raises the Detective's suspicions prematurely?
 
 Phong automated movement and butler button (and probably Linder movement?) - Yes, some approximation of this should be kept. There should be some interaction giving Phong the gun to be planted, or something similar, which could either involve tracking him down while he's walking around *or* pushing the button to summon him.
+
+Reading the grandfather clock to tell time - Yes, please keep this. (Hopefully more-or-less a copy-paste from the Witness code?)
