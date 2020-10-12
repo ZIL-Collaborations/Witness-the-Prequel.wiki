@@ -1,9 +1,13 @@
 ANALYZE - should not be implemented. Monica does not have access to the Duffy and the crime lab. A unique default response will suffice.
 
-SEARCH - Meh? Monica is not a detective and should be basically familiar with the contents of the house, so that we don't need the mechanics of doing a general vs. specific search. Unless we have a puzzle that specifically requires her to find something (something which has been accidentally misplaced?) I think a unique default is fine.
+SEARCH - Meh? Monica is not a detective and should be basically familiar with the contents of the house, so that we don't need the mechanics of doing a general vs. specific search. Unless we have a puzzle that specifically requires her to find something (something which has been accidentally misplaced? Perhaps the clock key?) I think a unique default is fine.
 
-The credit scroll - Rather than include the text of the original credit scroll (which would feel weird) or changing it to reflect the details of this game (which also seems a little off), how about a default along the lines of "Only guests and rubes look at that thing." ? That way it sidesteps the reality of the credit scroll...
+The credit scroll - Rather than include the text of the original credit scroll (which would feel weird) or changing it to reflect the details of this game (which also seems a little off), how about a different and shorter description, along the lines of "Only guests and rubes look at that thing." ? That way it sidesteps the reality of the credit scroll...
 
 HIDE - Not sure? It could be used constructively. It depends how much difficulty we want this game to have. 
 
+Drinking and smoking - Should be implemented, just with Monica-specific responses.
 
+Phong's keys and locked doors - Since the ownership of keys is a crucial element to the Witness plot (the clock key is mentioned as the thing that helps convict Monica) I think we should keep this--perhaps not in a way where Phong's keys are truly essential to winning, but where you can explore more of the house, and also get a bad outcome if Phong doesn't get the keys back before the Detective arrives because there's a ruckus about the keys' location and it raises the Detective's suspicions prematurely?
+
+Phong automated movement and butler button (and probably Linder movement?) - Yes, some approximation of this should be kept. There should be some interaction giving Phong the gun to be planted, or something similar, which could either involve tracking him down while he's walking around *or* pushing the button to summon him.
