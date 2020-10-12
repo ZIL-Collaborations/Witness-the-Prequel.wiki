@@ -6,7 +6,9 @@ EXAMINE CAREFULLY - Doesn't need to be implemented, unless we want to tie it to 
 
 The credit scroll - Rather than include the text of the original credit scroll (which would feel weird) or changing it to reflect the details of this game (which also seems a little off), how about a different and shorter description, along the lines of "Only guests and rubes look at that thing." ? That way it sidesteps the reality of the credit scroll...
 
-HIDE - Not sure? It could be used constructively. It depends how much difficulty we want this game to have. 
+HIDE (as in >HIDE BEHIND COUCH) - Not sure? It could be used constructively. It depends how much difficulty we want this game to have. 
+
+HIDE (as in >HIDE HANDGUN IN CLOCK) - Essential to the plot, but maybe it just works as a synonym for PUT?
 
 Drinking and smoking - Should be implemented, just with Monica-specific responses.
 
