@@ -25,6 +25,21 @@ Implement these steps to reach the "best" ending (presented in no particular ord
 - Interact with Linder to get clock key.
 - Install the mechanism in the clock.
 - Test, then repair, the butler button firing mechanism? (this might be one step too many?)
-- Install the clock gun in the clock/mechanism to Linder's satisfaction
+- Install the clock gun in the clock/mechanism to Linder's satisfaction (install mech, install gun, close clock, lock clock.)
 - Readjust the clock gun later without Linder or Phong seeing
+- Make sure the clock is closed and locked!
 - Either eat or flush the checklist.
+
+Specific puzzle solution(s):
+
+To get Linder out of the office so you can adjust the aim of the gun and close up the clock (WIP possibilities):
+
+- ACCUSE LINDER, drives him off for X minutes
+- Start the MG's engine, bringing him out to the garage to say "where are you going?!" and he'll linger there for a few minutes
+- Some option C?
+
+To occupy Phong so he won't be in/in view of the office when you adjust the aim of the gun and close up the clock (WIP possibilities):
+- Smoke a cigarette with him, which will keep him in the location where you smoke together for X minutes
+- Press the butler button elsewhere in the house, which will send him on the path there
+- Some option C?
+
