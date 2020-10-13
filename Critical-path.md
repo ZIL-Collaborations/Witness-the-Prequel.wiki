@@ -27,7 +27,7 @@ Implement these steps to reach the "best" ending (presented in no particular ord
 - Install the clock gun in the clock/mechanism to Linder's satisfaction (install mech, install gun, close clock, lock clock.)
 - Readjust the clock gun later without Linder or Phong seeing
 - Make sure the clock is closed and locked!
-- Either eat or flush the checklist.
+- Either eat or flush the checklist. (or throw in the fireplace?)
 
 Specific puzzle solution(s):
 
