@@ -9,11 +9,10 @@ Monica starts with these items:
 
 Phong starts with these items:
 - Keys
-- plain handgun (referred to later as the "muddy handgun" but it's not muddy yet. Player should never actually need to handle this item so it might not need to truly exist.)
+- Early in the game he will take the plain handgun, which starts out in the workshop attached to the mechanism and ballistics box (referred to later as the "muddy handgun" but it's not muddy yet. Player should never actually handle this item.)
 
 Linder starts with these items:
 - clock key
-
 
 Implement these steps to reach the "best" ending (presented in no particular order)
 
@@ -31,6 +30,19 @@ Implement these steps to reach the "best" ending (presented in no particular ord
 - Either eat or flush the checklist.
 
 Specific puzzle solution(s):
+
+To properly attach the mechanism to the clock:
+
+- Meet Linder in office
+- Get clock key from Linder
+- Unlock and open clock
+- Put mechanism in clock
+- Attach wires to mechanism (can skip this step if it's too fiddly and just describe it as part of putting the mechanism in the clock)
+- Push butler button (to test mechanism) -- no click, something's wrong
+- REPAIR WIRES or some such, to fix the button
+- Push butler button again (tests mechanism, click, it's working)
+- Install gun (aim is high and wide of the desk, just as Linder's plan requests)
+- Close and lock clock
 
 To get Linder out of the office so you can adjust the aim of the gun and close up the clock (WIP possibilities):
 
