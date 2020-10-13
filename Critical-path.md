@@ -3,6 +3,7 @@
 Monica starts with these items:
 * clock gun (referred to as "hidden handgun" in Witness, but that's a weird name to use when we're going to be the ones hiding it... is "clock gun" an okay name to use without creating tons of parser confusion? If not, what's a good non-colliding kind of name here? "remote gun"?
 * Checklist (hinting to the player what they have to do to "win")
+* Scrap of paper (or a different matchbook or something) with Terry's number (separate this from the checklist so the checklist can be reserved for people who want more hints)
 * clutch purse - either contains the items listed below, or just describes said objects which cannot be manipulated
 * key to the red MG (in the clutch, optional)
 * pocket money (in the clutch, optional) 
