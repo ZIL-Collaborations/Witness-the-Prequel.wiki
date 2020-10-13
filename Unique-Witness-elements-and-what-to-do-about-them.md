@@ -1,5 +1,7 @@
 ANALYZE - should not be implemented. Monica does not have access to the Duffy and the crime lab. A unique default response will suffice.
 
+ACCUSE and ARREST - should not be implemented as they were in Witness, as Monica is not a cop. (Although... an "ACCUSE LINDER" that dishes out some still-upset-about-mom story wouldn't go amiss...)
+
 SEARCH - Meh? Monica is not a detective and should be basically familiar with the contents of the house, so that we don't need the mechanics of doing a general vs. specific search. Unless we have a puzzle that specifically requires her to find something (something which has been accidentally misplaced? Perhaps the clock key?) I think a unique default is fine, although the urgency of having to find a misplaced item like the clock key could add a little something to the game.
 
 EXAMINE CAREFULLY - Doesn't need to be implemented, unless we want to tie it to a specific puzzle. (like, that the wiring on the butler button needs repair and Monica has to fix it? Meh?)
