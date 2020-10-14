@@ -12,6 +12,8 @@ Watch this space.
 
 ## The Game
 
+### Design Notes
+
 * [[Jason's Pitch]]
 * [[Jason's extended design thoughts]]
 * [[Unique Witness elements and what to do about them]]
