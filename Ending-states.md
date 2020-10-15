@@ -10,6 +10,7 @@ Immediate game-ending conditions would include:
 
 Distinct types of epilogue (there may be sub-variations):
 
+- Everything's as good as it can be! Epilogue talks about the upcoming swerve to go see a picture with Terry, heart racing but gotta look cool, etc. etc.
 - Monica basically does nothing at all to advance the plot. (Something along the lines of "welp, you decided to let him live, he embarrassedly sends the detective home and reluctantly pays Stiles off, but you never see eye to eye boo hoo")
 - Monica forgets to rig up the gun correctly (either the button isn't connected, or the gun wasn't re-aimed.) Epilogue talks about the shock you experience coming home to find the house quiet and everybody in it still alive.
 - Monica sets up the clock correctly, but hasn't dealt fully with the non-canon incriminating evidence, like the to-do list. (Alludes to nagging doubt or something like that?)
