@@ -19,3 +19,5 @@ Phong's keys and locked doors - Since the ownership of keys is a crucial element
 Phong automated movement and butler button (and probably Linder movement?) - Yes, some approximation of this should be kept. There should be some interaction giving Phong the gun to be planted, or something similar, which could either involve tracking him down while he's walking around *or* pushing the button to summon him.
 
 Reading the grandfather clock to tell time - Yes, please keep this. (Hopefully more-or-less a copy-paste from the Witness code?)
+
+Weather - Was a fun (and plot-relevant) part of the atmosphere in the original! And if we do implement the different timed modes (normal/super-challenging/super-sandbox) then we would want to pair that (perhaps supported by at least as much research as can be found in the original events.zil suggesting someone looked up old newspapers to get the timing right!).
