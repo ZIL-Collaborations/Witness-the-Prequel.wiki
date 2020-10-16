@@ -8,6 +8,15 @@
 * [The Witness on The Digital Antiquarian](https://www.filfre.net/2013/03/the-witness/)
 * [The Witness on The Infocom Files](https://github.com/the-infocom-files/witness)
 
+### Design Notes
+
+* [[Jason's Pitch]]
+* [[Jason's extended design thoughts]]
+* [[Unique Witness elements and what to do about them]]
+* [[Critical path]]
+* [[Ending states]]
+* [[Community Feedback]]
+
 ### Technical Details
 
 * This project is based on the "ZILF Game Substrate" template.
@@ -17,18 +26,3 @@
 
 * [GitHub](https://github.com/orgs/ZIL-Collaborations/teams/witness-prequel)
 * [Discord](https://discord.com/channels/602406342363316226/602418155641503744)
-
-## The Mechanics
-
-Watch this space.
-
-## The Game
-
-### Design Notes
-
-* [[Jason's Pitch]]
-* [[Jason's extended design thoughts]]
-* [[Unique Witness elements and what to do about them]]
-* [[Critical path]]
-* [[Ending states]]
-* [[Community Feedback]]
