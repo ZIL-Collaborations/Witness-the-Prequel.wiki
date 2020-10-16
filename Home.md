@@ -10,9 +10,8 @@
 
 ### Technical Details
 
-This project is based on the "ZILF Game Substrate" template.
-
-The target is version 3 of the Z-machine.
+* This project is based on the "ZILF Game Substrate" template.
+* The target is version 3 of the Z-machine.
 
 ### Team Discussions
 
