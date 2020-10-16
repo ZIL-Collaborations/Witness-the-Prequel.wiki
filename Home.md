@@ -14,6 +14,11 @@ This project is based on the "ZILF Game Substrate" template.
 
 The target is version 3 of the Z-machine.
 
+### Team Discussions
+
+* [GitHub](https://github.com/orgs/ZIL-Collaborations/teams/witness-prequel)
+* [Discord](https://discord.com/channels/602406342363316226/602418155641503744)
+
 ## The Mechanics
 
 Watch this space.
