@@ -24,5 +24,6 @@
 
 ### Team Discussions
 
-* [GitHub](https://github.com/orgs/ZIL-Collaborations/teams/witness-prequel)
 * [Discord](https://discord.com/channels/602406342363316226/602418155641503744)
+* [Facebook](https://www.facebook.com/groups/ZILcom)
+* [GitHub](https://github.com/orgs/ZIL-Collaborations/teams/witness-prequel)
